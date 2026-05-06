@@ -1,0 +1,37 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Packaging / builds
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local env files / secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Test / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Evaluation outputs
+eval/results/*.json
+eval/results/*.md
+!eval/results/.gitkeep
+
+# Logs
+*.log
