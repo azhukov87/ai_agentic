@@ -1,4 +1,4 @@
-# Agentic AI Weather & News Assistant (original rewrite)
+# Agentic AI Weather & News Assistant
 
 A Python agent that answers questions about **current weather** and **latest news** using:
 
