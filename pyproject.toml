@@ -24,4 +24,4 @@ package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["wx_news_assistant*", "servers*"]
+include = ["wx_news_assistant*", "servers*", "security_demo*"]
